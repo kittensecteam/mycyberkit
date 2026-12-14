@@ -43,11 +43,11 @@ pkg install git python
 ```
 
 ```
-git clone https://github.com/kittensecteam/YOUR-REPO-NAME.git
+git clone https://github.com/kittensecteam/mycyberkit.git
 ```
 
 ```
-cd YOUR-REPO-NAME
+cd mycyberkit
 ```
 
 ```
