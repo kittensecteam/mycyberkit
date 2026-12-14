@@ -1,4 +1,4 @@
-# mycyberkit
+# MYCYBERKIT
 A POWERFUL OSINT TOOL FOR ETHICAL HACKERS.
 A local, cross-platform cybersecurity toolkit (Termux, Parrot OS, Kali Linux, Arch Linux) built for OSINT research, digital forensics support, and authorised investigation work. It starts a local web server and gives you a browser-based dashboard with four tools: email breach checking, username enumeration, photo/PDF metadata extraction, and IP geolocation.
 ![Have a look👀](.//Screenshot_2026-05-24-13-26-02-261_com.termux-edit.jpg) 
